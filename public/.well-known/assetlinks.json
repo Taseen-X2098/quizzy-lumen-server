@@ -1,0 +1,5 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target" : { "namespace": "android_app", "package_name": "com.edu.coder.quizmade",
+               "sha256_cert_fingerprints": ["0B:5D:9C:A7:18:95:8B:40:49:D6:26:97:EA:CD:DF:E5:D3:9E:34:EB:D6:5E:FC:3C:AC:47:37:01:46:43:76:E3"] }
+}]

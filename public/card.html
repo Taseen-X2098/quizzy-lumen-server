@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{font-family: Helvetica, Roboto;}
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: clamp(200px, 70%, 500px);
+  margin: auto;
+  padding: 15px;
+  padding-bottom: 30px;
+  border-radius: .3em;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.container {
+  padding: 2px 16px;
+}
+a.anchor, a.anchor-2 {
+    display: block;
+    width: 120px;
+    margin-left: calc((100% - 120px)/ 2);
+    text-decoration: none;
+    background-color: #2196f4;
+    color: white;
+    padding: 7px;
+    text-align: center;
+    border-radius: .3em;
+    box-shadow: 0 2px 1px lightgrey;
+}
+
+a.anchor-2 {
+    margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;color: #2196f4;">QuizMade</h2>
+
+<div class="card">
+  <div class="container">
+    <p style="text-align: center;">
+        Press the button to open this site with QuizMade. If it is installed. Otherwise install it on play store.
+        If this link was opened in messenger or facebook. Click open with 'QuizMade' from the top right corner.
+    </p>
+    <a id="anchor" class="anchor" target="_blank">Open in app</a>
+    <a class="anchor-2" href="https://play.google.com/" target="_blank">Download app</a>
+  </div>
+</div>
+<script>
+    document.getElementById('anchor').href = location.href
+</script>
+
+</body>
+</html> 
